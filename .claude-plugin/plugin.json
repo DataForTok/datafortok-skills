@@ -1,0 +1,50 @@
+{
+  "name": "datafortok",
+  "displayName": "DataForTok: TikTok data",
+  "version": "1.0.0",
+  "description": "Public TikTok profile and video data for Claude Code: the DataForTok remote MCP server plus research skills (creator analysis, video stats tracking, creator comparison, campaign reports). No TikTok login, pay per result.",
+  "author": {
+    "name": "DataForTok",
+    "email": "info@datafortok.com",
+    "url": "https://datafortok.com"
+  },
+  "homepage": "https://datafortok.com/docs/mcp-server",
+  "repository": "https://github.com/DataForTok/datafortok-skills",
+  "license": "MIT",
+  "keywords": [
+    "tiktok",
+    "tiktok-api",
+    "tiktok-data",
+    "mcp",
+    "social-media",
+    "influencer",
+    "analytics"
+  ],
+  "documentationUrl": "https://datafortok.com/docs",
+  "supportUrl": "https://datafortok.com/docs",
+  "privacyPolicyUrl": "https://datafortok.com/legal/privacy",
+  "termsOfServiceUrl": "https://datafortok.com/legal/terms",
+  "network": {
+    "hosts": [
+      "api.datafortok.com"
+    ]
+  },
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "DataForTok API key",
+      "description": "sk_live_... for real data (400 free credits at https://datafortok.com/signup) or a free sk_test_... key for sample data. Create one at https://datafortok.com/dashboard/keys.",
+      "required": true,
+      "sensitive": true
+    }
+  },
+  "mcpServers": {
+    "datafortok": {
+      "type": "http",
+      "url": "https://api.datafortok.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
+    }
+  }
+}

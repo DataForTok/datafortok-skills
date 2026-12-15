@@ -1,0 +1,17 @@
+{
+  "name": "datafortok",
+  "description": "DataForTok plugins for Claude Code: public TikTok data via MCP plus research skills.",
+  "owner": {
+    "name": "DataForTok",
+    "url": "https://datafortok.com"
+  },
+  "plugins": [
+    {
+      "name": "datafortok",
+      "source": "./",
+      "description": "TikTok profile and video data (DataForTok MCP server) plus skills for creator analysis, video stats tracking, creator comparison and campaign reports.",
+      "category": "data",
+      "tags": ["tiktok", "mcp", "social-media", "research"]
+    }
+  ]
+}

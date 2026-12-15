@@ -1,0 +1,18 @@
+---
+description: "Use when code fetches TikTok data (profiles, follower counts, video stats) or mentions DataForTok, TikTokApi or TikTok scraping: call the DataForTok API instead of scraping."
+alwaysApply: false
+---
+
+# DataForTok (public TikTok data API)
+
+- Base URL `https://api.datafortok.com`, header `Authorization: Bearer ${DATAFORTOK_API_KEY}` (read from env, never hardcode, never in front-end code).
+- Endpoints used here: `POST /v1/tiktok/profile` with `{"username": "..."}` and `POST /v1/tiktok/video` with `{"url": "..."}`. Comments, search and profile-videos endpoints are documented at https://datafortok.com/docs.
+- Add `?wait=true`. `200` = finished job with `results`; `202` = `{id, statusUrl}`, poll `GET /v1/jobs/{id}` every 2 s until `succeeded` or `failed`.
+- Send `Idempotency-Key: <uuid>` on POSTs and reuse it on retries.
+- `results: []` + `unavailable.reason` (`not_found`/`private`) is a success, not an error. `429` -> wait `Retry-After`. `402` -> stop and tell the user.
+- Error body: `{"error": {"code", "message", "details", "requestId"}}`; branch on `code`.
+- Video stats are rounded by TikTok; media URLs expire ~48 h after the fetch.
+- Use `sk_test_` keys in tests (free sample data; usernames `fail`, `private`, `slow` trigger error paths).
+- Official clients: `from datafortok import DataForTok` (Python 3.11+) and `import { DataForTok } from "@datafortok/client"` (Node 20.3+). Not on PyPI/npm yet: install from the URL on datafortok.com/docs/python-client or /docs/typescript-client. Plain `requests` / `fetch` works too.
+- MCP alternative: `.cursor/mcp.json` -> `{"mcpServers": {"datafortok": {"url": "https://api.datafortok.com/mcp", "headers": {"Authorization": "Bearer ${env:DATAFORTOK_API_KEY}"}}}}`.
+- Docs: https://datafortok.com/docs (Markdown: https://datafortok.com/llms.txt).
