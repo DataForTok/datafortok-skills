@@ -1,6 +1,6 @@
 ---
 name: tiktok-creator-analysis
-description: Analyze a public TikTok creator from their profile and a sample of their videos - audience size, lifetime likes per video, engagement rate per video, what their best posts share (sound, hashtags, length, format), and a short verdict. Use when the user asks to research, vet, audit or summarize a TikTok creator or influencer, or asks "is this creator worth working with". Uses DataForTok for the data.
+description: TikTok creator and influencer analysis from public data. Reads a creator's profile and a sample of their videos for audience size, lifetime likes per video, engagement rate per video and what their best posts share (sound, hashtags, length, format), then gives a short verdict. Use when the user asks to research, vet, audit or summarize a TikTok creator or influencer, or asks "is this creator worth working with". Data comes from the DataForTok TikTok API (datafortok.com), no TikTok login needed.
 license: MIT
 compatibility: Needs the DataForTok MCP server or DATAFORTOK_API_KEY (see the datafortok-api skill). Scripts need Python 3.9+.
 metadata:

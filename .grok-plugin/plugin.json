@@ -7,7 +7,7 @@
     "email": "info@datafortok.com",
     "url": "https://datafortok.com"
   },
-  "homepage": "https://datafortok.com/docs/mcp-server",
+  "homepage": "https://datafortok.com",
   "repository": "https://github.com/DataForTok/datafortok-skills",
   "license": "MIT",
   "keywords": ["datafortok", "tiktok", "tiktok-api", "tiktok-data", "mcp", "agent-skills"],

@@ -1,6 +1,6 @@
 ---
 name: tiktok-video-stats-tracker
-description: Track public TikTok videos' plays, likes, comments, shares and saves over time - take snapshots on a schedule into a CSV, then report growth, growth per hour, and when a video stalled or took off. Use when the user wants to monitor a video, measure a campaign or launch post over days, watch a video go viral, or build a TikTok stats time series. Uses DataForTok for the data.
+description: TikTok video stats tracker. Snapshots public TikTok videos' plays, likes, comments, shares and saves on a schedule into a CSV, then reports growth, growth per hour, and when a video stalled or took off. Use when the user wants to monitor a video, measure a campaign or launch post over days, watch a video go viral, or build a TikTok stats time series. Data comes from the DataForTok TikTok API (datafortok.com), no TikTok login needed.
 license: MIT
 compatibility: Needs DATAFORTOK_API_KEY (or the DataForTok MCP server for one-off snapshots). Scripts need Python 3.9+, standard library only.
 metadata:

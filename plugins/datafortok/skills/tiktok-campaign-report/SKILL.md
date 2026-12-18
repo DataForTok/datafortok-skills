@@ -1,6 +1,6 @@
 ---
 name: tiktok-campaign-report
-description: Report on a set of TikTok posts from an influencer or brand campaign - fetch every post's current plays, likes, comments, shares and saves, total and rank them, compute engagement and cost per view if a budget is given, and flag deleted or private posts. Use when the user has a list of TikTok video URLs (a campaign, a creator brief, a content calendar) and wants a performance summary, a client report, or a CSV. Uses DataForTok for the data.
+description: TikTok campaign report for influencer and brand campaigns. Fetches every post's current plays, likes, comments, shares and saves, totals and ranks them, computes engagement and cost per view if a budget is given, and flags deleted or private posts. Use when the user has a list of TikTok video URLs (a campaign, a creator brief, a content calendar) and wants a performance summary, a client report, or a CSV. Data comes from the DataForTok TikTok API (datafortok.com), no TikTok login needed.
 license: MIT
 compatibility: Needs the DataForTok MCP server connected (bundled with this plugin; sign in with a DataForTok account).
 metadata:

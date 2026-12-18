@@ -1,12 +1,12 @@
 ---
 name: datafortok-api
-description: Fetch public TikTok data with the DataForTok API or its MCP server - a profile's follower, following, like and video counts, or one video's plays, likes, comments, shares, saves, caption, sound and hashtags. Use when the user asks for TikTok numbers about a public account or video, wants TikTok data in code (Python, JavaScript, curl), or another DataForTok skill needs data. No TikTok login needed.
+description: TikTok data API for AI agents. Fetches public TikTok profiles and videos as JSON with DataForTok (datafortok.com) or its MCP server - a profile's follower, following, like and video counts, or one video's plays, likes, comments, shares, saves, caption, sound and hashtags. Use when the user asks for TikTok numbers about a public account or video, wants TikTok data in code (Python, JavaScript, curl), or another DataForTok skill needs data. No TikTok login needed, pay per result.
 license: MIT
 compatibility: Needs network access to api.datafortok.com and a DataForTok API key in DATAFORTOK_API_KEY (or the DataForTok MCP server connected). Scripts need Python 3.9+, standard library only.
 metadata:
   author: DataForTok
   version: "1.0"
-  homepage: https://datafortok.com/docs
+  homepage: https://datafortok.com
 ---
 
 # DataForTok API

@@ -1,6 +1,6 @@
 ---
 name: tiktok-creator-comparison
-description: Compare several public TikTok creators side by side - followers, lifetime likes per video, follower-to-following ratio, and (with sample videos) median plays and engagement rate - and rank them for a stated goal such as a sponsorship shortlist or competitor benchmark. Use when the user gives two or more TikTok accounts and asks which is bigger, better, more engaged, or a better fit. Uses DataForTok for the data.
+description: TikTok creator comparison from public data. Puts several TikTok accounts side by side (followers, lifetime likes per video, follower-to-following ratio and, with sample videos, median plays and engagement rate) and ranks them for a stated goal such as a sponsorship shortlist or competitor benchmark. Use when the user gives two or more TikTok accounts and asks which is bigger, better, more engaged, or a better fit. Data comes from the DataForTok TikTok API (datafortok.com), no TikTok login needed.
 license: MIT
 compatibility: Needs the DataForTok MCP server or DATAFORTOK_API_KEY (see the datafortok-api skill). Scripts need Python 3.9+.
 metadata:

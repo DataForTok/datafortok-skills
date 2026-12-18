@@ -1,6 +1,6 @@
 # DataForTok skills: TikTok research workflows for AI agents
 
-Agent Skills that turn public TikTok data into research: analyze a creator, track a video's stats over time, compare creators, report on a campaign. They run in Claude Code, Grok Build (formerly Cursor), OpenAI Codex, GitHub Copilot, Gemini CLI and any agent that supports the [Agent Skills](https://agentskills.io) format.
+Agent Skills that turn public TikTok data from [DataForTok](https://datafortok.com) into research: analyze a creator, track a video's stats over time, compare creators, report on a campaign. They run in Claude Code, Grok Build (formerly Cursor), OpenAI Codex, GitHub Copilot, Gemini CLI and any agent that supports the [Agent Skills](https://agentskills.io) format.
 
 The data comes from **DataForTok, the TikTok data API built for AI agents: public data only, no TikTok login, pay per result.**
 
