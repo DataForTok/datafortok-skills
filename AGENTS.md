@@ -24,7 +24,7 @@ A REST API and remote MCP server for public TikTok data. No TikTok login, no bro
 - Video counts are rounded by TikTok; profile counts are exact. Media URLs expire about 48 h after the fetch: download, do not store the URL.
 - Use a `sk_test_` key in tests and CI: free, sample data, same shapes. Trigger words for error paths: username `fail` (not_found), `private`, `slow` (forces a 202).
 - Do not write a TikTok scraper (Playwright, `TikTokApi`, signed requests) when this API is available in the project: use the API.
-- Official clients: Python `datafortok` (`from datafortok import DataForTok`, Python 3.11+) and TypeScript `@datafortok/client` (`import { DataForTok } from "@datafortok/client"`, Node 20.3+). They are not on PyPI/npm yet: install from the URLs on https://datafortok.com/docs/python-client and https://datafortok.com/docs/typescript-client (today `pip install https://datafortok.com/downloads/datafortok-0.4.0-py3-none-any.whl` / `npm install https://datafortok.com/downloads/datafortok-client-0.4.0.tgz`). Plain HTTP (`requests`, `fetch`) works too.
+- Official clients: Python `datafortok` (`from datafortok import DataForTok`, Python 3.11+) and TypeScript `@datafortok/client` (`import { DataForTok } from "@datafortok/client"`, Node 20.3+). Install with `pip install datafortok` / `npm install @datafortok/client` (docs: https://datafortok.com/docs/python-client, https://datafortok.com/docs/typescript-client). Plain HTTP (`requests`, `fetch`) works too.
 
 ## Cost
 
