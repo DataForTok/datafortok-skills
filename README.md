@@ -17,7 +17,28 @@ npx skills add DataForTok/datafortok-skills
 /plugin install datafortok@datafortok
 ```
 
+**OpenAI Codex plugin** (skills plus the MCP server; Codex signs in with OAuth on first use):
+
+```bash
+codex plugin marketplace add DataForTok/datafortok-skills
+codex plugin add datafortok@datafortok
+```
+
+**Gemini CLI extension** (skills, `GEMINI.md` context and the MCP server):
+
+```bash
+gemini extensions install https://github.com/DataForTok/datafortok-skills
+```
+
+Then run `/mcp auth datafortok` in Gemini CLI to sign in.
+
+**Grok Build (formerly Cursor) and Kiro**: add this repository as a plugin or power from its GitHub URL, `https://github.com/DataForTok/datafortok-skills` (Kiro: Powers > Add Custom Power > Import power from GitHub). Both read `skills/` and connect the MCP server with an OAuth sign-in.
+
 Manual: copy any folder under `skills/` into your agent's skills directory (for Claude Code, `~/.claude/skills/` or `.claude/skills/` in a project).
+
+### What runs and where data goes
+
+The skills are Markdown plus `scripts/dft.py` (Python standard library), which reads `DATAFORTOK_API_KEY` and calls only `https://api.datafortok.com`. The plugin manifests connect the hosted MCP server at `https://api.datafortok.com/mcp`; nothing is installed or run locally besides the skill scripts. The Claude Code plugin stores your API key in Claude Code's credential store; the Codex, Gemini CLI, Grok Build and Kiro manifests hold no key and sign in with OAuth. Details in [SECURITY.md](SECURITY.md).
 
 ## Setup
 

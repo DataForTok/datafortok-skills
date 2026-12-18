@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "datafortok",
+  "version": "1.1.0",
+  "description": "Public TikTok profile and video data for AI agents: the DataForTok remote MCP server plus research skills (creator analysis, video stats tracking, creator comparison, campaign reports). No TikTok login, pay per result.",
+  "author": {
+    "name": "DataForTok",
+    "email": "info@datafortok.com",
+    "url": "https://datafortok.com"
+  },
+  "homepage": "https://datafortok.com/docs/mcp-server",
+  "repository": "https://github.com/DataForTok/datafortok-skills",
+  "license": "MIT",
+  "keywords": [
+    "datafortok",
+    "tiktok",
+    "tiktok api",
+    "tiktok data",
+    "tiktok profile",
+    "tiktok video stats",
+    "tiktok creator analysis",
+    "mcp",
+    "agent-skills"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "DataForTok",
+        "shortDescription": "Public TikTok profiles and videos as JSON for AI agents. No TikTok login, pay per result.",
+        "longDescription": "The TikTok data API built for AI agents: public data only, no TikTok login, pay per result. The plugin connects DataForTok's remote MCP server (https://api.datafortok.com/mcp; tools tiktok_profile, tiktok_video, tiktok_comments, tiktok_search, tiktok_profile_videos, get_job, list_jobs, get_account) and adds five research skills: datafortok-api, tiktok-creator-analysis, tiktok-video-stats-tracker, tiktok-creator-comparison and tiktok-campaign-report. Sign in with OAuth on first use, or use an API key. Every scraper call is billed to your DataForTok account at 4 credits per result, only when the job succeeds; 400 free credits (100 results) once you confirm your email. Requests go only to api.datafortok.com.",
+        "developerName": "DataForTok",
+        "category": "Research",
+        "capabilities": ["Interactive", "Read"],
+        "websiteURL": "https://datafortok.com",
+        "privacyPolicyURL": "https://datafortok.com/legal/privacy",
+        "termsOfServiceURL": "https://datafortok.com/legal/terms",
+        "defaultPrompt": [
+          "Use DataForTok to get @tiktok's follower, like and video counts.",
+          "Use DataForTok to get the plays, likes, comments, shares and saves of this TikTok video: <URL>.",
+          "Use DataForTok to analyze this TikTok creator from their profile and these five videos: <URLs>."
+        ],
+        "brandColor": "#26F4EE",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

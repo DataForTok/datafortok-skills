@@ -1,0 +1,15 @@
+{
+  "name": "datafortok",
+  "version": "1.1.0",
+  "description": "Public TikTok profile and video data for Grok Build: DataForTok's remote MCP server (OAuth sign-in on first use) plus research skills for creator analysis, video stats tracking, creator comparison and campaign reports. No TikTok login, pay per result.",
+  "author": {
+    "name": "DataForTok",
+    "email": "info@datafortok.com",
+    "url": "https://datafortok.com"
+  },
+  "homepage": "https://datafortok.com/docs/mcp-server",
+  "repository": "https://github.com/DataForTok/datafortok-skills",
+  "license": "MIT",
+  "keywords": ["datafortok", "tiktok", "tiktok-api", "tiktok-data", "mcp", "agent-skills"],
+  "mcpServers": "./.grok-plugin/mcp.json"
+}

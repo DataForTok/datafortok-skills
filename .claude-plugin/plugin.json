@@ -1,7 +1,7 @@
 {
   "name": "datafortok",
   "displayName": "DataForTok: TikTok data",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Public TikTok profile and video data for Claude Code: the DataForTok remote MCP server plus research skills (creator analysis, video stats tracking, creator comparison, campaign reports). No TikTok login, pay per result.",
   "author": {
     "name": "DataForTok",

@@ -1,0 +1,13 @@
+{
+  "name": "datafortok",
+  "version": "1.1.0",
+  "description": "Public TikTok profiles and videos as JSON for AI agents: DataForTok's remote MCP server plus TikTok research skills. No TikTok login, pay per result.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "datafortok": {
+      "type": "http",
+      "url": "https://api.datafortok.com/mcp",
+      "description": "DataForTok TikTok data: public profiles and videos as JSON. Sign in with /mcp auth datafortok."
+    }
+  }
+}
