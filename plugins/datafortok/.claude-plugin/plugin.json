@@ -1,5 +1,6 @@
 {
   "name": "datafortok",
+  "displayName": "DataForTok: TikTok data",
   "version": "1.1.0",
   "description": "Public TikTok profile and video data for Claude: the DataForTok remote MCP server plus research skills (creator analysis, video stats tracking, creator comparison, campaign reports). No TikTok login, pay per result.",
   "author": {
@@ -10,8 +11,17 @@
   "homepage": "https://datafortok.com/docs/mcp-server",
   "repository": "https://github.com/DataForTok/datafortok-skills",
   "license": "MIT",
-  "keywords": ["tiktok", "tiktok-api", "tiktok-data", "mcp", "social-media", "influencer", "analytics"],
-  "categories": ["data", "research", "marketing"],
+  "documentationUrl": "https://datafortok.com/docs",
+  "supportUrl": "https://datafortok.com/docs",
+  "keywords": [
+    "tiktok",
+    "tiktok-api",
+    "tiktok-data",
+    "mcp",
+    "social-media",
+    "influencer",
+    "analytics"
+  ],
   "privacyPolicyUrl": "https://datafortok.com/legal/privacy",
   "termsOfServiceUrl": "https://datafortok.com/legal/terms",
   "mcpServers": {
