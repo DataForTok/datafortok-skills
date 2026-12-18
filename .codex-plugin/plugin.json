@@ -1,7 +1,7 @@
 {
   "name": "datafortok",
-  "version": "1.1.0",
-  "description": "Public TikTok profile and video data for AI agents: the DataForTok (datafortok.com) remote MCP server plus research skills (creator analysis, video stats tracking, creator comparison, campaign reports). No TikTok login, pay per result.",
+  "version": "1.2.0",
+  "description": "Public TikTok profile and video data for AI agents: the DataForTok (datafortok.com) remote MCP server plus research skills (creator analysis and vetting, viral video breakdowns, outlier videos, hooks and captions, engagement benchmarks, competitor research, content ideas, creator comparison, campaign reports, video stats tracking). No TikTok login, pay per result.",
   "author": {
     "name": "DataForTok",
     "email": "info@datafortok.com",
@@ -26,7 +26,7 @@
   "interface": {
     "displayName": "DataForTok",
     "shortDescription": "Public TikTok profiles and videos as JSON for AI agents. No TikTok login, pay per result. datafortok.com",
-    "longDescription": "The TikTok data API built for AI agents: public data only, no TikTok login, pay per result. The plugin connects the DataForTok (datafortok.com) remote MCP server (https://api.datafortok.com/mcp; tools tiktok_profile, tiktok_video, tiktok_comments, tiktok_search, tiktok_profile_videos, get_job, list_jobs, get_account) and adds five research skills: datafortok-api, tiktok-creator-analysis, tiktok-video-stats-tracker, tiktok-creator-comparison and tiktok-campaign-report. Sign in with OAuth on first use, or use an API key. Every scraper call is billed to your DataForTok account at 4 credits per result, only when the job succeeds; 400 free credits (100 results) once you confirm your email. Requests go only to api.datafortok.com.",
+    "longDescription": "The TikTok data API built for AI agents: public data only, no TikTok login, pay per result. The plugin connects the DataForTok (datafortok.com) remote MCP server (https://api.datafortok.com/mcp; tools tiktok_profile, tiktok_video, get_job, list_jobs, get_account) and adds twelve TikTok research skills: datafortok-api, tiktok-creator-analysis, tiktok-creator-vetting, tiktok-viral-video-breakdown, tiktok-outlier-finder, tiktok-caption-hook-analyzer, tiktok-engagement-benchmark, tiktok-competitor-research, tiktok-content-ideas, tiktok-creator-comparison, tiktok-campaign-report and tiktok-video-stats-tracker. Sign in with OAuth on first use, or use an API key. Every scraper call is billed to your DataForTok account at 4 credits per result, only when the job succeeds; 100 free lookups (400 credits), no card, once you confirm your email. Requests go only to api.datafortok.com.",
     "developerName": "DataForTok",
     "category": "Research",
     "capabilities": [

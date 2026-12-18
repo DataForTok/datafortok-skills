@@ -1,6 +1,6 @@
 {
   "name": "datafortok",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Public TikTok profiles and videos as JSON for AI agents: the DataForTok (datafortok.com) remote MCP server plus TikTok research skills. No TikTok login, pay per result.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {

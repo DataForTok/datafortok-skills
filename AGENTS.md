@@ -10,7 +10,6 @@ A REST API and remote MCP server for public TikTok data. No TikTok login, no bro
 |---|---|---|
 | `POST /v1/tiktok/profile` | `{"username": "name"}` (also `@Name` or a profile URL) | used by the skills |
 | `POST /v1/tiktok/video` | `{"url": "<video URL, short link or id>"}` | used by the skills |
-| `POST /v1/tiktok/comments`, `/v1/tiktok/search`, `/v1/tiktok/profile-videos` | – | not live yet: they return `endpoint_not_enabled` (free); don't call them |
 
 ## Rules
 

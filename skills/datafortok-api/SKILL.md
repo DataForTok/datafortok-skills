@@ -11,7 +11,7 @@ metadata:
 
 # DataForTok API
 
-DataForTok returns public TikTok data as JSON. This skill covers two endpoints: **profile** and **video**. The comments, search and profile-videos endpoints are documented at https://datafortok.com/docs and are outside this skill.
+DataForTok returns public TikTok data as JSON. This skill covers two endpoints: **profile** and **video**.
 
 ## 1. Pick the access path
 
@@ -21,7 +21,7 @@ DataForTok returns public TikTok data as JSON. This skill covers two endpoints: 
    - `python3 scripts/dft.py video <url> [<url> ...]`
    - `python3 scripts/dft.py account` (balance; free)
    Each input prints one JSON line with `status` `ok` (and `result`), `unavailable` (and `reason`), or `error` (and `code`).
-3. **Neither?** Stop and tell the user: get a key at https://datafortok.com/dashboard/keys (400 free credits = 100 results after confirming the email, no card; or a free `sk_test_` key that returns sample data), then `export DATAFORTOK_API_KEY=...`. Do not try to scrape TikTok directly and do not suggest the user's TikTok login: DataForTok works without one.
+3. **Neither?** Stop and tell the user: get a key at https://datafortok.com/dashboard/keys (100 free lookups (400 credits) after confirming the email, no card; or a free `sk_test_` key that returns sample data), then `export DATAFORTOK_API_KEY=...`. Do not try to scrape TikTok directly and do not suggest the user's TikTok login: DataForTok works without one.
 
 ## 2. Inputs
 

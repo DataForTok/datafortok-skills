@@ -9,7 +9,7 @@
     {
       "name": "datafortok",
       "source": "./",
-      "description": "TikTok profile and video data (DataForTok MCP server, datafortok.com) plus skills for creator analysis, video stats tracking, creator comparison and campaign reports.",
+      "description": "TikTok profile and video data (DataForTok MCP server, datafortok.com) plus 12 TikTok research skills: creator analysis and vetting, viral video breakdowns, outlier videos, hooks and captions, engagement benchmarks, competitor research, content ideas, creator comparison, campaign reports and video stats tracking.",
       "category": "data",
       "tags": ["tiktok", "mcp", "social-media", "research"]
     }

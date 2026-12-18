@@ -11,12 +11,12 @@ metadata:
 
 # DataForTok API
 
-DataForTok returns public TikTok data as JSON. This skill covers two endpoints: **profile** and **video**. The comments, search and profile-videos endpoints are documented at https://datafortok.com/docs and are outside this skill.
+DataForTok returns public TikTok data as JSON. This skill covers two endpoints: **profile** and **video**.
 
 ## 1. Pick the access path
 
 1. **Use the MCP tools.** This plugin connects the DataForTok MCP server, with tools named `tiktok_profile`, `tiktok_video`, `get_job` and `get_account`. A tool that answers with a job id and `status: running` is not finished: call `get_job` with that id after a few seconds. Never call the scraper tool again for the same input (that is a second charge).
-2. **Tools missing or asking to sign in?** Tell the user to connect the DataForTok server in their plugin or connector settings and sign in with a DataForTok account (https://datafortok.com/signup: 400 free credits = 100 results after confirming the email, no card). Do not try to scrape TikTok directly and do not suggest the user's TikTok login: DataForTok works without one.
+2. **Tools missing or asking to sign in?** Tell the user to connect the DataForTok server in their plugin or connector settings and sign in with a DataForTok account (https://datafortok.com/signup: 100 free lookups (400 credits) after confirming the email, no card). Do not try to scrape TikTok directly and do not suggest the user's TikTok login: DataForTok works without one.
 
 ## 2. Inputs
 

@@ -11,7 +11,7 @@ DataForTok is the TikTok data API built for AI agents: public data only, no TikT
 
 ## Tools
 
-- `tiktok_profile`, `tiktok_video`, `tiktok_comments`, `tiktok_search`, `tiktok_profile_videos`: each runs a job billed to the user's DataForTok account (4 credits per result, only when the job succeeds) and waits up to 50 seconds for it.
+- `tiktok_profile`, `tiktok_video`: each runs a job billed to the user's DataForTok account (4 credits per result, only when the job succeeds) and waits up to 50 seconds for it.
 - `get_job`, `list_jobs`, `get_account`: free.
 
 ## Rules

@@ -1,8 +1,8 @@
 {
   "name": "datafortok",
   "displayName": "DataForTok: TikTok data",
-  "version": "1.1.0",
-  "description": "Public TikTok profile and video data for Claude: the DataForTok (datafortok.com) remote MCP server plus research skills (creator analysis, video stats tracking, creator comparison, campaign reports). No TikTok login, pay per result.",
+  "version": "1.2.0",
+  "description": "Public TikTok profile and video data for Claude: the DataForTok (datafortok.com) remote MCP server plus research skills (creator analysis and vetting, viral video breakdowns, outlier videos, hooks and captions, engagement benchmarks, competitor research, content ideas, creator comparison, campaign reports, video stats tracking). No TikTok login, pay per result.",
   "author": {
     "name": "DataForTok",
     "email": "info@datafortok.com",
