@@ -56,7 +56,7 @@ Key fields: see [references/fields.md](references/fields.md). The essentials:
 
 ## 6. Writing code for the user
 
-When the user wants code rather than an answer, use the official client if the project can install it: Python `from datafortok import DataForTok` (3.11+; `DataForTok()` reads `DATAFORTOK_API_KEY` and `DATAFORTOK_BASE_URL`; `api.tiktok_profile({"username": "tiktok"})`) or TypeScript `import { DataForTok } from "@datafortok/client"` (`new DataForTok({ apiKey, baseUrl: "https://api.datafortok.com" })`; `api.run("tiktokProfile", { username: "tiktok" })`). Neither is on PyPI/npm yet: the install URL is on https://datafortok.com/docs/python-client and https://datafortok.com/docs/typescript-client. Otherwise plain HTTP:
+When the user wants code rather than an answer, use the official client if the project can install it: Python `from datafortok import DataForTok` (3.11+; `DataForTok()` reads `DATAFORTOK_API_KEY` and `DATAFORTOK_BASE_URL`; `api.tiktok_profile({"username": "tiktok"})`) or TypeScript `import { DataForTok } from "@datafortok/client"` (`new DataForTok({ apiKey, baseUrl: "https://api.datafortok.com" })`; `api.run("tiktokProfile", { username: "tiktok" })`). They are on PyPI (`datafortok`) and npm (`@datafortok/client`); setup: https://datafortok.com/docs/python-client and https://datafortok.com/docs/typescript-client. Otherwise plain HTTP:
 
 ```python
 import os, requests
